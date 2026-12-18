@@ -72,3 +72,15 @@ No Windows PowerShell, `curl` não é o curl de verdade; use
 | `.claude/skills/` | Skills do projeto (escrever-teste, mensagem-de-erro) |
 | `.githooks/pre-commit`, `scripts/bloqueia-segredo.js` | Portões contra segredo |
 | `.github/workflows/` | CI e revisão por IA |
+
+## Créditos
+
+Trabalho individual de **Italo Sampaio**, desenvolvido com assistência de
+agentes de IA ao longo dos labs (OpenCode, Copilot e Muse). O
+fechamento das entregas e a revisão final do repositório, em
+18/12/2026, foram feitos com o **Muse** como coautor/assistente:
+conferência contra o roteiro da disciplina, testes de cobertura,
+correções encontradas por esses testes e documentação. As decisões do
+projeto e a autoria dos commits são do aluno; o processo está registrado
+no diário de bordo (`diario/DIARIO.md`) e nas evidências em
+`docs/planos/` e `docs/revisoes/`.
